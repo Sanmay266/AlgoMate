@@ -1,0 +1,25 @@
+{
+  "name": "algomate",
+  "version": "1.0.0",
+  "description": "AlgoMate - Your Personal Data Structures & Algorithms Learning Companion",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": [
+    "dsa",
+    "algorithms",
+    "learning",
+    "education",
+    "coding"
+  ],
+  "author": "AlgoMate Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
